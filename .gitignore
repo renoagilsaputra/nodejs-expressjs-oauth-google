@@ -1,0 +1,103 @@
+# Node.js
+# ===============================
+
+# Dependency directories
+node_modules/
+/jspm_packages/
+/web_modules/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Runtime files
+.npm/
+.eslintcache
+.pnp/
+.pnp.js
+
+# Environment variables
+.env
+
+# Build artifacts
+/dist/
+/build/
+/out/
+/coverage/
+
+# Compiled files
+*.js.map
+*.ts.map
+*.flow
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# IDE and Editor specific files
+# ===============================
+
+# VS Code
+.vscode/
+# Uncomment if you want to ignore all VS Code settings
+# .vscode/*
+# !.vscode/settings.json
+# !.vscode/tasks.json
+# !.vscode/launch.json
+# !.vscode/extensions.json
+
+# IntelliJ-based IDEs
+.idea/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Atom
+.atom/
+
+# Vim
+.vimrc.local
+.vim/
+
+# OS generated files
+# ===============================
+
+.DS_Store
+Thumbs.db
+ehthumbs.db
+.Spotlight-V100
+.Trashes
+desktop.ini
+npm-debug.log*
+yarn-error.log*
+yarn-debug.log*
+.tool-versions # asdf version manager
+
+# Test and coverage
+/coverage/
+.nyc_output/
+.temp/
+
+# Production deployments
+.next/ # Next.js build output
+.nuxt/ # Nuxt.js build output
+.cache/ # Gatsby cache
+
+# Docker
+Dockerfile.backup
+docker-compose.backup
+
+# Other
+*.iml # IntelliJ IDEA module files
+.project # Eclipse project files
+.classpath # Eclipse classpath files
+.settings/ # Eclipse settings directory
+
+## SSL Certificates
+*.pem
